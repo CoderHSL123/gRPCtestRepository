@@ -1,0 +1,5 @@
+这是一个gRPC的代码示例
+拥有一个gRPC服务器和一个gRPC客户端
+
+后续会参照该示例代码的CMake文件写gRPC的CMakeLists.txt文件
+同时也会参照c++代码写gRPC的客户端和服务端代码

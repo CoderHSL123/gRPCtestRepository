@@ -1,0 +1,18 @@
+syntax="proto3";
+
+package hello;
+//Greeter是我们定义的服务名是一个类 其内部有一个Service类就是后续服务端要重写的类
+service Greeter
+{
+    rpc SayHello(HelloRequest) returns(HelloReply) {}
+}
+
+message HelloRequest
+{
+    string message=1;
+}
+
+message HelloReply
+{
+    string message=1;
+}
